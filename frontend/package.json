@@ -1,0 +1,12 @@
+{
+  "name": "tugas-pakfandik",
+  "private": true,
+  "workspaces": [
+    "web",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=web",
+    "build": "npm run build --workspace=web"
+  }
+}

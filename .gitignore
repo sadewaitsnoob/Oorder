@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.next/
+.turbo/
+out/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Runtime data
+backend/uploads/
+uploads/
+*.log
+
+# Build metadata
+*.tsbuildinfo
+
+# Editor / OS
+.DS_Store
+coverage/
